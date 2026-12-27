@@ -16,6 +16,14 @@ Designed and developed the official corporate website for LERA GOLD, a mining an
 
 The project establishes a professional digital presence for the company, showcasing its operations, services, projects, sustainability initiatives, career opportunities and corporate news.
 
+## Website Showcase
+
+| Homepage | Company Profile |
+|:---:|:---:|
+| ![Homepage](screenshots/homepage.JPG) | ![Company Profile](screenshots/profile.JPG) |
+| **Gallery** | **Get in Touch** |
+| ![Gallery](screenshots/gallery.JPG) | ![Get in Touch](screenshots/get%20in%20touch.JPG) |
+
 ## Project Information
 
 | Detail | Information |
@@ -30,7 +38,7 @@ The project establishes a professional digital presence for the company, showcas
 
 ## Key Features
 
-- Fully responsive design across desktop, tablet and mobile devices.
+- Responsive design across desktop, tablet and mobile devices.
 - Custom corporate user interface.
 - Interactive image sliders and navigation.
 - Smooth scrolling and scroll-triggered animations.
