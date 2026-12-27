@@ -18,7 +18,7 @@ The project establishes a professional digital presence for the company, showcas
 
 ## Website Showcase
 
-| Homepage | Company Profile |
+| Homepage | Employee Profile |
 |:---:|:---:|
 | ![Homepage](screenshots/homepage.JPG) | ![Company Profile](screenshots/profile.JPG) |
 | **Gallery** | **Get in Touch** |
